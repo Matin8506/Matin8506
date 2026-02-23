@@ -20,15 +20,10 @@
 ```CPP
 class Matin : public Me {
 public:
-    
     vector<string> ProgrammingLanguages = { "Python" , "Java" , "C" , "C++" };
-
     vector<string> OtherLanguages = { "HTML" , "CSS" };
-
     vector<string> Editors = { "VS Code" , "IntelliJ IDEA" };
-
     vector<string> Platforms = { "Windows" };
-
     vector<string> OtherTools = { "Git" };
 };
 ```
